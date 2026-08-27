@@ -1,0 +1,3 @@
+- insert:
+    - id: manual-voice-input
+      name: dsh-manual-voice-input-plugin
